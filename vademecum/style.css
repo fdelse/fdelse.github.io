@@ -1,4 +1,4 @@
-/* Vademecum di grammatica italiana — style.css — versione 1.6 */
+/* Vademecum di grammatica italiana — style.css — versione 1.7 */
 :root{
   --ink:#1b1e27;
   --ink-soft:#4a4f5e;
@@ -190,6 +190,11 @@ td.ex-cell b{font-style:normal;font-weight:600;color:var(--lvl);}
 /* nelle tabelle con esempi la prima colonna può andare a capo, così gli esempi hanno spazio */
 table:has(td.ex-cell) td:first-child{white-space:normal;min-width:8em;}
 td.ex-cell{min-width:13em;}
+/* tabelle in corsivo con molte colonne (es. I connettivi): niente larghezza minima, così tutte le colonne stanno nella scheda */
+table:has(th:nth-child(6)) td.ex-cell, table:has(th:nth-child(6)):has(td.ex-cell) td:first-child{min-width:0;}
+table:has(th:nth-child(6)):has(td.ex-cell) :is(td,th){padding:5px 6px;}
+table:has(th:nth-child(6)):has(td.ex-cell) th{letter-spacing:0;font-size:10.5px;}
+table:has(th:nth-child(6)) td.ex-cell{font-size:13.5px;}
 .tbl-intro{margin-top:16px;}
 ul.sch{margin:2px 0 0;padding-left:17px;list-style:none;}
 ul.sch > li{margin:0 0 7px;position:relative;}

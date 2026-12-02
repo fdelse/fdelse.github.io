@@ -1,5 +1,5 @@
 {
-  "versione": "1.8",
+  "versione": "1.9",
   "livello": "C1",
   "schede": [
     {
@@ -793,106 +793,66 @@
           "ex": "<b>Secondo me</b> è troppo caro. / <b>A mio parere</b> la proposta va rivista. / <b>A mio avviso</b> si tratta di un errore di valutazione. / <b>Dal mio punto di vista</b>, il piano è realistico ma troppo costoso."
         }
       ],
-      "warn": "<b>Registro:</b> «poiché, pertanto, nondimeno» appartengono allo scritto formale e nel parlato spontaneo suonano artificiosi: lì si preferiscono «siccome, quindi, però». Non sono sinonimi intercambiabili, ma il problema va in una sola direzione: i connettivi semplici come «e, ma, perché» vanno bene anche nello scritto formale, mentre quelli formali nel parlato informale sono un errore di registro, non di grammatica. Fa eccezione «insomma»: sta nella colonna centrale, ma è tipico del parlato, e nello scritto formale si sostituisce con «in conclusione» o «in definitiva».",
+      "warn": "<b>Registro:</b> «poiché, pertanto, nondimeno» appartengono allo scritto formale e nel parlato spontaneo suonano artificiosi: lì si preferiscono «siccome, quindi, però». Non sono sinonimi intercambiabili, ma il problema va in una sola direzione: i connettivi semplici come «e, ma, perché» vanno bene anche nello scritto formale, mentre quelli formali nel parlato informale sono un errore di registro, non di grammatica. Fa eccezione «insomma»: sta nella riga B1–B2, ma è tipico del parlato, e nello scritto formale si sostituisce con «in conclusione» o «in definitiva».",
       "tables": [
         {
-          "before": "<b>Che cosa fa ogni funzione.</b>",
+          "caption": "che cosa fa ogni funzione e i suoi connettivi, dal più semplice al più formale",
           "plain": true,
           "headers": [
-            "funzione",
-            "che cosa fa"
+            "",
+            "aggiungere",
+            "opporre",
+            "concedere",
+            "causa",
+            "conseguenza",
+            "condizione",
+            "concludere",
+            "opinione"
           ],
           "rows": [
             [
-              "aggiungere",
-              "un'informazione in più, nella stessa direzione della prima"
-            ],
-            [
-              "opporre",
-              "la seconda informazione va contro la prima o la limita"
-            ],
-            [
-              "concedere",
-              "c'è un ostacolo, ma il fatto succede lo stesso"
-            ],
-            [
-              "causa",
-              "spiega perché succede una cosa"
-            ],
-            [
-              "conseguenza",
-              "la seconda informazione è il risultato della prima"
-            ],
-            [
-              "condizione",
-              "una cosa succede solo se ne succede un'altra"
-            ],
-            [
-              "concludere",
-              "chiude o riassume un discorso"
-            ],
-            [
-              "opinione",
+              "che cosa fa",
+              "un'informazione in più, nella stessa direzione della prima",
+              "la seconda informazione va contro la prima o la limita",
+              "c'è un ostacolo, ma il fatto succede lo stesso",
+              "spiega perché succede una cosa",
+              "la seconda informazione è il risultato della prima",
+              "una cosa succede solo se ne succede un'altra",
+              "chiude o riassume un discorso",
               "segnala che quella che segue è una valutazione personale"
-            ]
-          ]
-        },
-        {
-          "caption": "la stessa funzione, dal più semplice al più formale",
-          "headers": [
-            "funzione",
-            "A1–A2",
-            "B1–B2",
-            "C1"
-          ],
-          "rows": [
-            [
-              "aggiungere",
-              "e, anche",
-              "in più, inoltre",
-              "peraltro, oltre a ciò"
             ],
             [
-              "opporre",
-              "ma",
-              "però, tuttavia",
-              "nondimeno, d'altra parte"
+              "A1–A2",
+              "<b>e, anche</b>",
+              "<b>ma</b>",
+              "<b>anche se</b>",
+              "<b>perché</b>",
+              "<b>così</b>",
+              "<b>se</b>",
+              "<b>alla fine</b>",
+              "<b>secondo me</b>"
             ],
             [
-              "concedere",
-              "anche se",
-              "benché, sebbene",
-              "per quanto, malgrado"
+              "B1–B2",
+              "<b>in più, inoltre</b>",
+              "<b>però, tuttavia</b>",
+              "<b>benché, sebbene</b>",
+              "<b>siccome, dato che</b>",
+              "<b>quindi, perciò</b>",
+              "<b>purché</b>",
+              "<b>insomma, in conclusione</b>",
+              "<b>a mio parere</b>"
             ],
             [
-              "causa",
-              "perché",
-              "siccome, dato che",
-              "poiché, in quanto"
-            ],
-            [
-              "conseguenza",
-              "così",
-              "quindi, perciò",
-              "pertanto, di conseguenza"
-            ],
-            [
-              "condizione",
-              "se",
-              "purché",
-              "a condizione che, a patto che"
-            ],
-            [
-              "concludere",
-              "alla fine",
-              "insomma, in conclusione",
-              "in definitiva, in sintesi"
-            ],
-            [
-              "opinione",
-              "secondo me",
-              "a mio parere",
-              "a mio avviso, dal mio punto di vista"
+              "C1",
+              "<b>peraltro, oltre a ciò</b>",
+              "<b>nondimeno, d'altra parte</b>",
+              "<b>per quanto, malgrado</b>",
+              "<b>poiché, in quanto</b>",
+              "<b>pertanto, di conseguenza</b>",
+              "<b>a condizione che, a patto che</b>",
+              "<b>in definitiva, in sintesi</b>",
+              "<b>a mio avviso, dal mio punto di vista</b>"
             ]
           ]
         }
