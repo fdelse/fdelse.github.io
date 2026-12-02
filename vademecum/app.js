@@ -1,9 +1,9 @@
-/* Vademecum di grammatica italiana — app.js — versione 4.8
+/* Vademecum di grammatica italiana — app.js — versione 4.9
    Le schede stanno in dati/<livello>.json.
    Quando modifichi un file di dati, aggiorna la sua versione qui sotto in DATI
    (e il campo "versione" nel file): serve a far riscaricare il file al browser. */
-const VERSIONE = "4.8";
-const DATI = {a:"1.8", a2:"1.9", b1:"2.4", b2:"1.6", c1:"1.7"};
+const VERSIONE = "4.9";
+const DATI = {a:"1.8", a2:"1.9", b1:"2.4", b2:"1.6", c1:"1.8"};
 
 /* ===== Livelli ===== */
 const LEVELS = [
