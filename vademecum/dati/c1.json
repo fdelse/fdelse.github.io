@@ -1,5 +1,5 @@
 {
-  "versione": "1.6",
+  "versione": "1.7",
   "livello": "C1",
   "schede": [
     {
@@ -754,7 +754,7 @@
       "lvl": "c1",
       "cat": "Sintassi",
       "title": "I connettivi",
-      "def": "Gli <b>snodi logici</b> che legano le frasi di un testo e ne mostrano la struttura: aggiunta, opposizione, concessione (un ostacolo che non cambia il risultato), causa, conseguenza, conclusione, opinione. Ogni funzione ha connettivi di diversa difficoltà e formalità: la tabella li mette in fila dai più semplici ai più formali, così si vede quale alternativa proporre a seconda del livello.",
+      "def": "Gli <b>snodi logici</b> che legano le frasi di un testo e ne mostrano la struttura: aggiunta, opposizione, concessione (un ostacolo che non cambia il risultato), causa, conseguenza, condizione, conclusione, opinione. Ogni funzione ha connettivi di diversa difficoltà e formalità: la tabella li mette in fila dai più semplici ai più formali, così si vede quale alternativa proporre a seconda del livello.",
       "uses": [
         {
           "label": "stessa funzione, connettivo diverso secondo il livello e il registro",
@@ -779,6 +779,10 @@
         {
           "label": "conseguenza: la seconda informazione è il risultato della prima",
           "ex": "Ero stanco, <b>così</b> sono andato a letto presto. / Il treno era in ritardo, <b>quindi</b> ho preso un taxi. / Non ho studiato, <b>perciò</b> non ho passato l'esame. / Il pagamento non è stato effettuato entro i termini; <b>pertanto</b> il contratto si intende risolto. / I costi delle materie prime sono aumentati; <b>di conseguenza</b>, i prezzi verranno adeguati."
+        },
+        {
+          "label": "condizione: una cosa succede solo se ne succede un'altra. «Se» vuole l'indicativo quando la condizione è reale (per tutti i tipi vedi <i>Il periodo ipotetico</i>); «purché», «a condizione che» e «a patto che» vogliono sempre il congiuntivo (vedi <i>Il periodo ipotetico misto</i>)",
+          "ex": "Vengo alla festa <b>se</b> finisco presto. / Ti aiuto volentieri, <b>purché</b> tu mi dica che cosa devo fare. / Lo sconto è valido <b>a condizione che</b> il pagamento avvenga entro trenta giorni. / Accettiamo la proposta, <b>a patto che</b> i tempi di consegna siano rispettati."
         },
         {
           "label": "concludere: chiudono o riassumono un discorso; «insomma» è tipico del parlato",
@@ -829,6 +833,12 @@
               "così",
               "quindi, perciò",
               "pertanto, di conseguenza"
+            ],
+            [
+              "condizione",
+              "se",
+              "purché",
+              "a condizione che, a patto che"
             ],
             [
               "concludere",
