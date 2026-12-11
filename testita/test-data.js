@@ -1,4 +1,4 @@
-// test-data.js v1.4 — 1/10/2026: v1.4 solo commento (item numerati da 1); v1.3: «diag» spostato da [94] a [95], «forse» nel no di [100] es0#1; v1.2: [100] es0 doppia chiave; v1.1: «no» ampliato dalle email
+// test-data.js v1.5 — 11/12/2026: v1.5 [69] es0 scelta del modo, [69] es2 e [72] es2 consegne neutre, [74] es1 e es2 riscritti con reggente al condizionale, «saprebbe» nel no di [67] es0#3 e [96] es0#5; v1.4 — 1/10/2026: v1.4 solo commento (item numerati da 1); v1.3: «diag» spostato da [94] a [95], «forse» nel no di [100] es0#1; v1.2: [100] es0 doppia chiave; v1.1: «no» ampliato dalle email
 const TEST_STRUCTURES = [
   {
     "lvl": "a",
@@ -11444,7 +11444,8 @@ const TEST_STRUCTURES = [
             "no": [
               "Essarebbe",
               "Sarà",
-              "Sarebbero"
+              "Sarebbero",
+              "Saprebbe"
             ]
           },
           {
@@ -11759,66 +11760,62 @@ const TEST_STRUCTURES = [
     "exercises": [
       {
         "type": "Riempimento",
-        "fmt": "fill",
-        "instr": "Scrivi il congiuntivo imperfetto del verbo tra parentesi.",
+        "fmt": "buco",
+        "instr": "In un testo scritto formale, scegli la forma corretta.",
         "items": [
           {
-            "q": "Pensavo che Marco ___ più attento. (essere)",
-            "a": "fosse",
-            "no": [
-              "forse",
-              "era",
-              "sia",
-              "fossi"
-            ]
+            "q": "Cercavamo un appartamento che ___ almeno un balcone, ma non ne abbiamo trovato nessuno.",
+            "options": [
+              "avesse",
+              "aveva",
+              "avrebbe"
+            ],
+            "answer": 0
           },
           {
-            "q": "Speravo che tu ___ prima. (arrivare)",
-            "a": "arrivassi",
-            "no": [
-              "arrivavi",
-              "arrivi",
-              "arrivasse"
-            ]
-          },
-          {
-            "q": "Volevo che voi ___ con noi. (venire)",
-            "a": "veniste",
-            "no": [
-              "venite",
-              "venivate",
-              "veniate",
-              "venissero"
-            ]
-          },
-          {
-            "q": "Credevo che Marta ___ meglio. (stare)",
-            "a": "stesse",
-            "no": [
-              "stese",
-              "stava",
-              "stia",
-              "stessi"
-            ]
-          },
-          {
-            "q": "Speravo che Marco e Luca ___ di sì. (dire)",
-            "a": "dicessero",
-            "no": [
-              "dicevano",
-              "dicano",
-              "dicesse",
-              "dicesserono"
-            ]
-          },
-          {
-            "q": "Immaginavo che Sofia ___ aiutarci. (potere)",
-            "a": "potesse",
-            "no": [
+            "q": "Non c'era nessuno che ___ aiutarci.",
+            "options": [
+              "potesse",
               "poteva",
-              "possa",
-              "potessi"
-            ]
+              "potrebbe"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Spende come se ___ il doppio.",
+            "options": [
+              "guadagnasse",
+              "guadagnava",
+              "guadagnerebbe"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Era strano che nessuno ___ niente.",
+            "options": [
+              "dicesse",
+              "diceva",
+              "direbbe"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Dopo che ___ la notizia, Giulia ha chiamato subito i genitori.",
+            "options": [
+              "aveva ricevuto",
+              "avesse ricevuto",
+              "avrebbe ricevuto"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Sapevo che Marta ___ ragione, ma non volevo ammetterlo.",
+            "options": [
+              "aveva",
+              "avesse",
+              "avrebbe"
+            ],
+            "answer": 0
           }
         ]
       },
@@ -11862,7 +11859,7 @@ const TEST_STRUCTURES = [
       {
         "type": "Trasformazione",
         "fmt": "buco",
-        "instr": "Riscrivi la frase al passato mantenendo il congiuntivo: scegli la versione corretta.",
+        "instr": "Riscrivi la frase al passato: scegli la versione corretta.",
         "items": [
           {
             "q": "Bisogna che lui si sbrighi. →",
@@ -12375,7 +12372,7 @@ const TEST_STRUCTURES = [
       {
         "type": "Trasformazione",
         "fmt": "buco",
-        "instr": "Riscrivi la frase al passato mantenendo il congiuntivo: scegli la versione corretta.",
+        "instr": "Riscrivi la frase al passato: scegli la versione corretta.",
         "items": [
           {
             "q": "Sono sorpreso che non ci abbiano risposto. →",
@@ -12705,44 +12702,44 @@ const TEST_STRUCTURES = [
       {
         "type": "Correzione",
         "fmt": "errore",
-        "instr": "Individua e clicca dove c'è l'errore.",
+        "instr": "In un testo scritto formale, individua e clicca dove c'è l'errore.",
         "items": [
           {
-            "q": "Pensavo che Marco abbia sbagliato strada e che fosse ancora lontano.",
-            "wrong": "abbia",
-            "fix": "avesse"
+            "q": "Vorrei che mi invii le fatture entro venerdì.",
+            "wrong": "invii",
+            "fix": "inviasse"
           },
           {
-            "q": "Credo che oggi fossero già rientrati e che stiano bene.",
-            "wrong": "fossero",
-            "fix": "siano"
+            "q": "L'azienda sperava che il progetto si concluda entro l'estate.",
+            "wrong": "concluda",
+            "fix": "concludesse"
           },
           {
-            "q": "Speravo che tu venga con noi e che restassi a cena.",
-            "wrong": "venga",
-            "fix": "venissi"
+            "q": "Ci auguriamo che la consegna avvenisse nei tempi previsti.",
+            "wrong": "avvenisse",
+            "fix": "avvenga"
           },
           {
-            "q": "Temevo che non capiate il problema e che vi arrabbiaste.",
-            "wrong": "capiate",
-            "fix": "capiste"
+            "q": "Sarebbe opportuno che i candidati portino un documento d'identità.",
+            "wrong": "portino",
+            "fix": "portassero"
           },
           {
-            "q": "È possibile che oggi avessero dimenticato l'appuntamento e che siano rimasti a casa.",
-            "wrong": "avessero",
-            "fix": "abbiano"
+            "q": "Il direttore temeva che i giornalisti abbiano già saputo tutto.",
+            "wrong": "abbiano",
+            "fix": "avessero"
           },
           {
-            "q": "Bisognava che arriviamo prima e che avvisassimo.",
-            "wrong": "arriviamo",
-            "fix": "arrivassimo"
+            "q": "Riteniamo opportuno che il pagamento venisse effettuato entro fine mese.",
+            "wrong": "venisse",
+            "fix": "venga"
           }
         ]
       },
       {
         "type": "Trasformazione",
         "fmt": "buco",
-        "instr": "Riscrivi la frase al passato scegliendo la forma verbale corretta.",
+        "instr": "In un testo scritto formale, trasforma la frase: scegli la versione corretta.",
         "items": [
           {
             "q": "Penso che sia in ritardo. →",
@@ -12763,20 +12760,20 @@ const TEST_STRUCTURES = [
             "answer": 0
           },
           {
-            "q": "Spero che tu risponda. →",
+            "q": "Preferiamo che l'incontro si svolga online. →",
             "options": [
-              "Speravo che tu rispondessi.",
-              "Speravo che tu risponda.",
-              "Speravo che tu rispondevi."
+              "Preferiremmo che l'incontro si svolgesse online.",
+              "Preferiremmo che l'incontro si svolga online.",
+              "Preferiremmo che l'incontro si svolgerebbe online."
             ],
             "answer": 0
           },
           {
-            "q": "Ho paura che tu ti offenda. →",
+            "q": "Ci fa piacere che partecipiate all'inaugurazione. →",
             "options": [
-              "Avevo paura che tu ti offendessi.",
-              "Avevo paura che tu ti offenda.",
-              "Avevo paura che tu ti offendevi."
+              "Ci farebbe piacere che partecipaste all'inaugurazione.",
+              "Ci farebbe piacere che partecipiate all'inaugurazione.",
+              "Ci farebbe piacere che partecipereste all'inaugurazione."
             ],
             "answer": 0
           },
@@ -12790,11 +12787,11 @@ const TEST_STRUCTURES = [
             "answer": 0
           },
           {
-            "q": "Occorre che firmiate oggi. →",
+            "q": "Conviene che prenotiate in anticipo. →",
             "options": [
-              "Occorreva che voi firmaste quel giorno.",
-              "Occorreva che voi firmiate quel giorno.",
-              "Occorreva che voi firmavate quel giorno."
+              "Converrebbe che prenotaste in anticipo.",
+              "Converrebbe che prenotiate in anticipo.",
+              "Converrebbe che prenotereste in anticipo."
             ],
             "answer": 0
           }
@@ -16449,7 +16446,8 @@ const TEST_STRUCTURES = [
             "no": [
               "fosse",
               "era",
-              "sarebbe stato"
+              "sarebbe stato",
+              "saprebbe"
             ]
           },
           {
